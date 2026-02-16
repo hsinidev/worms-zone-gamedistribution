@@ -1,0 +1,16 @@
+{
+"companyName": "Funny Games",
+"productName": "Worms Zone",
+"productVersion": "0.1",
+"dataUrl": "Worms Zone.data.unityweb",
+"wasmCodeUrl": "Worms Zone.wasm.code.unityweb",
+"wasmFrameworkUrl": "Worms Zone.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.2.9f1"
+}
